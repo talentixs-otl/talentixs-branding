@@ -21,6 +21,8 @@ class TalentixsBranding(http.Controller):
         if not company:
             return request.not_found()
         stream = request.env["ir.binary"]._get_image_stream_from(
-            company, "talentixs_branding_logo", placeholder=DEFAULT_LOGO,
+            company.root_id or company,
+            "talentixs_branding_logo_root",
+            placeholder=DEFAULT_LOGO,
         )
         return stream.get_response()
