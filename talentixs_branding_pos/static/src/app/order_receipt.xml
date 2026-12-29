@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<templates id="template" xml:space="preserve">
+    <t t-name="talentixs_branding_pos.OrderReceipt"
+       t-inherit="point_of_sale.OrderReceipt"
+       t-inherit-mode="extension">
+        <xpath expr="//div[hasclass('pos-receipt')]" position="inside">
+            <div t-if="props.data.headerData.company.talentixs_branding_short_text"
+                 class="o_talentixs_branding pos-receipt-order-data text-center pt-2"
+                 t-out="props.data.headerData.company.talentixs_branding_short_text"/>
+        </xpath>
+    </t>
+</templates>

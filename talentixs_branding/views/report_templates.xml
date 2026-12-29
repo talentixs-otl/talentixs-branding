@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- Branding line under the footer of every external layout, invoices only. -->
+    <template id="talentixs_branding_report_footer">
+        <div t-if="o and o._name == 'account.move' and company.talentixs_branding_short_text"
+             class="o_talentixs_branding text-center text-muted small w-100"
+             t-out="company.talentixs_branding_short_text"/>
+    </template>
+
+    <template id="talentixs_branding_external_layout_striped" inherit_id="web.external_layout_striped">
+        <xpath expr="//div[hasclass('o_footer_content') or contains(@t-attf-class, 'o_footer_content')]" position="inside">
+            <t t-call="talentixs_branding.talentixs_branding_report_footer"/>
+        </xpath>
+    </template>
+
+    <template id="talentixs_branding_external_layout_boxed" inherit_id="web.external_layout_boxed">
+        <xpath expr="//div[hasclass('o_footer_content') or contains(@t-attf-class, 'o_footer_content')]" position="inside">
+            <t t-call="talentixs_branding.talentixs_branding_report_footer"/>
+        </xpath>
+    </template>
+
+    <template id="talentixs_branding_external_layout_bold" inherit_id="web.external_layout_bold">
+        <xpath expr="//div[hasclass('o_footer_content') or contains(@t-attf-class, 'o_footer_content')]" position="inside">
+            <t t-call="talentixs_branding.talentixs_branding_report_footer"/>
+        </xpath>
+    </template>
+
+    <template id="talentixs_branding_external_layout_standard" inherit_id="web.external_layout_standard">
+        <xpath expr="//div[hasclass('o_footer_content') or contains(@t-attf-class, 'o_footer_content')]" position="inside">
+            <t t-call="talentixs_branding.talentixs_branding_report_footer"/>
+        </xpath>
+    </template>
+
+    <template id="talentixs_branding_external_layout_folder" inherit_id="web.external_layout_folder">
+        <xpath expr="//div[hasclass('o_footer_content') or contains(@t-attf-class, 'o_footer_content')]" position="inside">
+            <t t-call="talentixs_branding.talentixs_branding_report_footer"/>
+        </xpath>
+    </template>
+
+    <template id="talentixs_branding_external_layout_wave" inherit_id="web.external_layout_wave">
+        <xpath expr="//div[hasclass('o_footer_content') or contains(@t-attf-class, 'o_footer_content')]" position="inside">
+            <t t-call="talentixs_branding.talentixs_branding_report_footer"/>
+        </xpath>
+    </template>
+
+    <template id="talentixs_branding_external_layout_bubble" inherit_id="web.external_layout_bubble">
+        <xpath expr="//div[hasclass('o_footer_content') or contains(@t-attf-class, 'o_footer_content')]" position="inside">
+            <t t-call="talentixs_branding.talentixs_branding_report_footer"/>
+        </xpath>
+    </template>
+</odoo>
