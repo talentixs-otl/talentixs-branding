@@ -12,15 +12,15 @@
                         <div class="content-group">
                             <div class="row mt8">
                                 <label for="talentixs_branding_short_text" class="col-lg-3 o_light_label" string="Short"/>
-                                <field name="talentixs_branding_short_text"/>
+                                <field name="talentixs_branding_short_text" class="col-lg-9"/>
                             </div>
                             <div class="row">
                                 <label for="talentixs_branding_long_text" class="col-lg-3 o_light_label" string="Long"/>
-                                <field name="talentixs_branding_long_text"/>
+                                <field name="talentixs_branding_long_text" class="col-lg-9"/>
                             </div>
                             <div class="row">
                                 <label for="talentixs_branding_url" class="col-lg-3 o_light_label" string="URL"/>
-                                <field name="talentixs_branding_url" widget="url"/>
+                                <field name="talentixs_branding_url" widget="url" class="col-lg-9"/>
                             </div>
                         </div>
                     </setting>
