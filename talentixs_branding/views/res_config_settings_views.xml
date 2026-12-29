@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="talentixs_branding_res_config_settings_view_form" model="ir.ui.view">
+        <field name="name">res.config.settings.view.form.inherit.talentixs.branding</field>
+        <field name="model">res.config.settings</field>
+        <field name="inherit_id" ref="account.res_config_settings_view_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//block[@id='invoicing_settings']" position="after">
+                <block title="Talentixs Branding" id="talentixs_branding_settings">
+                    <setting id="talentixs_branding_texts" string="Branding Texts"
+                             help="Footer on invoice PDF and POS receipt (short), emails and portal (long)">
+                        <div class="content-group">
+                            <div class="row mt8">
+                                <label for="talentixs_branding_short_text" class="col-lg-3 o_light_label" string="Short"/>
+                                <field name="talentixs_branding_short_text"/>
+                            </div>
+                            <div class="row">
+                                <label for="talentixs_branding_long_text" class="col-lg-3 o_light_label" string="Long"/>
+                                <field name="talentixs_branding_long_text"/>
+                            </div>
+                            <div class="row">
+                                <label for="talentixs_branding_url" class="col-lg-3 o_light_label" string="URL"/>
+                                <field name="talentixs_branding_url" widget="url"/>
+                            </div>
+                        </div>
+                    </setting>
+                    <setting id="talentixs_branding_logo" string="Branding Logo"
+                             help="Linked logo on emails and portal; empty uses the Talentixs logo">
+                        <field name="talentixs_branding_logo" widget="image" class="w-auto" options="{'size': [0, 40]}"/>
+                    </setting>
+                </block>
+            </xpath>
+        </field>
+    </record>
+</odoo>

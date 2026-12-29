@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <template id="talentixs_branding_portal_invoice_page" inherit_id="account.portal_invoice_page">
+        <xpath expr="//div[@id='invoice_content']/div[hasclass('o_portal_html_view')]" position="after">
+            <t t-set="talentixs_company" t-value="invoice.company_id.sudo()"/>
+            <div t-if="talentixs_company.talentixs_branding_long_text"
+                 class="o_talentixs_branding d-flex align-items-center justify-content-center gap-2 mt-3 text-muted small">
+                <a t-att-href="talentixs_company.talentixs_branding_url or None" target="_blank">
+                    <img t-att-src="'/talentixs_branding/logo/%s' % talentixs_company.id"
+                         alt="Talentixs" style="height: 20px;"/>
+                </a>
+                <span t-out="talentixs_company.talentixs_branding_long_text"/>
+            </div>
+        </xpath>
+    </template>
+</odoo>
