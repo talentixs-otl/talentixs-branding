@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <template id="talentixs_branding_mail_notification_layout" inherit_id="mail.mail_notification_layout">
+        <xpath expr="//body/div[last()]" position="inside">
+            <t t-if="record and record._name == 'account.move' and company and company.talentixs_branding_long_text">
+                <t t-set="talentixs_base_url" t-value="company.get_base_url()"/>
+                <div class="o_talentixs_branding" style="margin-top:16px; color:#999999; font-size:11px; text-align:center;">
+                    <a t-att-href="company.talentixs_branding_url or None" target="_blank" style="text-decoration:none;">
+                        <img t-att-src="'%s/talentixs_branding/logo/%s' % (talentixs_base_url, company.id)"
+                             alt="Talentixs" style="height:20px; vertical-align:middle; border:0;"/>
+                    </a>
+                    <span t-out="company.talentixs_branding_long_text" style="vertical-align:middle;"/>
+                </div>
+            </t>
+        </xpath>
+    </template>
+</odoo>

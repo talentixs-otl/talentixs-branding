@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- Server-side QWeb, also rendered by the POS frontend: only dict access on `company`. -->
+    <template id="talentixs_branding_pos_order_receipt_footer" inherit_id="point_of_sale.pos_order_receipt_footer">
+        <xpath expr="//div[@name='footer_powered_by']" position="before">
+            <div t-if="company.get('talentixs_branding_short_text')"
+                 class="o_talentixs_branding w-100 text-center mt-2"
+                 t-out="company.get('talentixs_branding_short_text')"/>
+        </xpath>
+    </template>
+</odoo>

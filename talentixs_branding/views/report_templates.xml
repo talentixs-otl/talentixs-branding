@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!-- Footer content is shared by every external layout since 20.0; invoices only. -->
+    <template id="talentixs_branding_external_layout_footer_content" inherit_id="web.external_layout_footer_content">
+        <xpath expr="//div[contains(@t-attf-class, 'o_footer_content')]/table" position="after">
+            <div t-if="o and o._name == 'account.move' and company.talentixs_branding_short_text"
+                 class="o_talentixs_branding text-center text-muted small w-100"
+                 t-out="company.talentixs_branding_short_text"/>
+        </xpath>
+    </template>
+</odoo>
